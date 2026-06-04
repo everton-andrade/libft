@@ -1,0 +1,4 @@
+Libftest/
+*.o
+a.out
+test*/
